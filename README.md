@@ -255,3 +255,7 @@ Contributions welcome!
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+## claude-node
+
+[claude-node](https://github.com/claude-node/claude-node): claude-node: Python package for bridging Claude Code CLI via subprocess and stream-json
